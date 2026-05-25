@@ -1,0 +1,49 @@
+# JUCE / C++
+.vs/
+**/.vs/
+*.user
+*.suo
+*.wsuo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.ipch
+*.vsidx
+*.sqlite
+*.db
+*.db-shm
+*.db-wal
+*.bin
+*.tlog
+*.obj
+*.iobj
+*.res
+
+# Build outputs
+Binaries/
+Build/
+Builds/**/x64/
+Builds/**/x86/
+Builds/**/Release/
+Builds/**/Debug/
+
+# Plugin artifacts
+*.vst3
+*.dll
+*.pdb
+*.exe
+*.ilk
+*.exp
+*.lib
+*.recipe
+*.FileListAbsolute.txt
+
+# macOS junk
+.DS_Store
+
+# Logs
+*.log
+
+# Codex local secrets or local-only config
+.codex/local.*
